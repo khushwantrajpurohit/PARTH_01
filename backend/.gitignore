@@ -1,0 +1,44 @@
+# Dependencies
+frontend/node_modules/
+backend/__pycache__/
+backend/*/__pycache__/
+backend/*/*/__pycache__/
+backend/*/*/*/__pycache__/
+backend/.venv/
+backend/venv/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment
+.env
+.env.local
+backend/.env
+
+# Build
+frontend/.next/
+frontend/out/
+backend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML models
+backend/app/ml/models/*.pkl
+backend/app/ml/models/*.joblib
+*.pickle
+
+# Notebooks (checkpoints)
+backend/notebooks/.ipynb_checkpoints/
+
+# Logs
+*.log
+/tmp/

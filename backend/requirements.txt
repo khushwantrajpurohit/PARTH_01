@@ -1,0 +1,114 @@
+# fastapi==0.115.0
+# uvicorn[standard]==0.32.0
+# pydantic==2.10.0
+# pydantic-settings==2.6.0
+# python-dotenv==1.0.1
+
+# # Supabase
+# supabase==2.6.0
+# gotrue==2.4.4
+
+# # JWT
+# pyjwt==2.10.0
+# passlib[bcrypt]==1.7.4
+# python-multipart==0.0.12
+
+# # Async HTTP
+# httpx==0.27.2
+
+# # Redis
+# redis==5.2.0
+
+# # Vector store
+# pinecone-client==5.0.0
+# pinecone[grpc]==5.0.0
+
+# # ML / data science
+# numpy==2.1.0
+# scipy==1.14.0
+# scikit-learn==1.5.0
+# xgboost==2.1.0
+# pandas==2.2.0
+# joblib==1.4.0
+
+# # LLM / LangChain
+# langchain==0.3.0
+# langchain-core==0.3.0
+# langchain-mistralai==0.2.0
+# langchain-community==0.3.0
+# langgraph==0.2.0
+# langgraph-checkpoint==1.0.0
+
+# # Jupyter
+# jupyter==1.1.0
+# notebook==7.2.0
+# ipykernel==6.29.0
+# matplotlib==3.9.0
+# seaborn==0.13.0
+
+# # Testing
+# pytest==8.3.0
+# pytest-asyncio==0.24.0
+# httpx==0.28.0
+
+# # Utilities
+# alembic==1.13.0
+# psycopg2-binary==2.9.10
+# SQLAlchemy==2.0.0
+
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.10.0
+pydantic-settings==2.6.0
+python-dotenv==1.0.1
+
+# Supabase
+supabase==2.6.0
+
+# JWT
+pyjwt==2.10.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.12
+
+# Async HTTP
+httpx==0.27.2
+
+# Redis
+redis==5.2.0
+
+# Vector Store
+pinecone==5.0.0
+
+# ML / Data Science
+# ML / Data Science
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.0
+xgboost==2.1.0
+pandas==2.2.0
+joblib==1.4.0
+
+# LLM
+langchain==0.3.0
+langchain-core>=0.3.0,<0.4
+langchain-community==0.3.0
+langchain-mistralai==0.2.0
+langgraph>=0.2.27
+
+# Jupyter
+jupyter==1.1.0
+notebook==7.2.0
+ipykernel==6.29.0
+
+# Visualization
+matplotlib==3.9.0
+seaborn==0.13.0
+
+# Testing
+pytest==8.3.0
+pytest-asyncio==0.24.0
+
+# Database
+SQLAlchemy==2.0.0
+alembic==1.13.0
+psycopg2-binary==2.9.10

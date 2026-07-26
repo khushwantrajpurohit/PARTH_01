@@ -1,0 +1,24 @@
+{
+  "question_subject_classifier": [
+    {
+      "version": 1,
+      "path": "question_subject_classifier_v1.pkl",
+      "metadata": {
+        "accuracy": 0.9,
+        "n_train": 1920,
+        "n_test": 480,
+        "classes": [
+          "Computer Networks",
+          "Computer Organization and Architecture",
+          "Digital Logic",
+          "General Aptitude",
+          "Mathematics",
+          "Operating System",
+          "Programming and Data Structure",
+          "Theory of Computation"
+        ],
+        "dataset": "..\\..\\questions-classified.csv"
+      }
+    }
+  ]
+}

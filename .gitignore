@@ -1,0 +1,54 @@
+.DS_Store
+node_modules
+####################
+# Python
+####################
+backend/.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+####################
+# Environment
+####################
+.env
+.env.*
+!.env.example
+
+####################
+# Node
+####################
+node_modules/
+frontend/node_modules/
+
+####################
+# Next.js
+####################
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+####################
+# Build
+####################
+dist/
+build/
+
+####################
+# Logs
+####################
+*.log
+
+####################
+# VS Code
+####################
+.vscode/
+
+####################
+# OS
+####################
+.DS_Store
+Thumbs.db
